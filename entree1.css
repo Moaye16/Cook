@@ -1,0 +1,38 @@
+body{
+    margin: 0;
+    padding: 0;
+    
+}
+/* HEADER */
+.site-header{
+    background: linear-gradient(PINK, white);
+    padding: 2px;
+    align-items: center;
+    text-align: center;
+    font-family:monospace;
+    font-size: 20px;
+}
+
+
+
+/* CARD */
+
+.cards-container {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 30px;
+ margin-top: 20px;
+ 
+}
+.card {
+
+ width: 280px;
+ border-radius: 20px;
+ overflow: hidden;
+ box-shadow: 2px 12px 25px 5px rgba(63, 220, 248, 0.15);
+ position: relative;
+}
+.card:hover{
+    scale: 1.1;
+}

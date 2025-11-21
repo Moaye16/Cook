@@ -1,0 +1,31 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffdbef;
+}
+.about-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#about h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+    color: #cc5cab;
+}
+
+.about-item {
+    margin-bottom: 40px;
+}
+
+.about-item h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #cc5cab;
+}
+
+.about-item p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}

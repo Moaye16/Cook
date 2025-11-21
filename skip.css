@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgb(222, 188, 194),rgb(245, 149, 245),rgb(70, 69, 69));
+    background-size: cover;
+    margin-bottom: 300px;
+    margin-top: 180px;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    align-items: center;
+    text-align: center;
+    margin-top: 110px;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+    align-items: center;
+    text-align: center;
+}
+button{
+    border-radius: 24px;
+   border: 0;
+   font-weight: bold;
+   width: 30%;
+   padding: 17px;
+   transition: 0.6s;
+   cursor: pointer;
+   
+}
+div{
+    align-items: center;
+   text-align: center;
+   justify-content: center;
+
+}
+div a{
+    text-decoration: none;
+}
+button:hover{
+   background-color: azure;
+   text-decoration: underline;
+   background-color: transparent;
+   color: green;
+   border: 0;
+   width: 40%;
+   border: 2px solid black;
+}

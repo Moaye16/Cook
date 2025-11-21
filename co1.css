@@ -1,0 +1,114 @@
+
+body{
+   margin: 0;
+   padding: 0;
+   background: linear-gradient(rgb(222, 188, 194),rgb(245, 149, 245),rgb(70, 69, 69));
+   background-size: cover;
+   margin-bottom: 150px;
+   
+}
+section{
+   padding: 25px;
+    border-radius: 30px;
+    align-items: center;
+    text-align: center;
+    width: 40%;
+    height: 60vh;
+    margin-left: 400px;
+    margin-top: 100px; 
+    backdrop-filter: blur(50px);
+    background-color: rgb(238, 219, 243);
+}
+section h2{
+   font-size: 30px;
+   align-items: center;
+   text-align: center;
+   margin-top: 10px;
+   margin-bottom: 5px;
+   font-style: oblique;
+}
+.name input{
+   width: 90%;
+   height: 5vh;
+   border-radius: 18px;
+   border-top: none;
+   border-left: none;
+   border-right: none;
+   border-color: white;
+   margin-bottom: 2px;
+   outline: none;
+   background-color: transparent;
+   padding-bottom: 5px;
+   padding-top: 5px;
+
+}
+.name input::placeholder{
+   opacity: 3;
+   color: grey;
+}
+.label{
+   color: white;
+}
+.label input{
+   justify-content: space-between;
+   margin-bottom: 15px;
+   margin-top: 15px;
+   cursor: pointer;
+}
+.label a{
+   color: rgb(60, 60, 209);
+   text-decoration: none;
+}
+.label a:hover{
+   text-decoration: underline;
+}
+.label label{
+   margin-right: 140px;
+   cursor: pointer;
+}
+.btn{
+   border-radius: 24px;
+   border: 0;
+   font-weight: bold;
+   width: 60%;
+   padding: 17px;
+   transition: 0.6s;
+   cursor: pointer;
+   
+}
+.btn:hover{
+   background-color: transparent;
+   color: rgb(255, 255, 255);
+   border: 0;
+   width: 80%;
+   border: 2px solid black;
+}
+.btn a{
+    color: black;
+    text-decoration: none;
+    font-style: italic;
+}
+.enregistrement{
+   display: flex;
+   align-items: center;
+   text-align: center;
+}
+.inscrire{
+   
+   color: rgb(60, 60, 209);
+   font-size: 15px;
+   text-decoration: none;
+   display: flex;
+   padding-right: 25px;
+   
+}
+.inscrire:hover{
+   text-decoration: underline;
+}
+
+.pas-de-compte{
+   color: white;
+  margin-right: 5px;
+  margin-left: 150px;
+   display: flex;
+}
